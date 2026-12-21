@@ -15,6 +15,6 @@ Problem URL:
 https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/
 
 Submission Date:
-2026-11-11 04:16:05
+2026-12-21 15:42:37
 
 Generated automatically by LeetSync.
