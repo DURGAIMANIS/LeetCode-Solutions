@@ -10,6 +10,6 @@ Problem URL:
 https://leetcode.com/problems/customers-who-never-order/
 
 Submission Date:
-2026-11-11 03:52:41
+2026-12-21 15:29:02
 
 Generated automatically by LeetSync.
