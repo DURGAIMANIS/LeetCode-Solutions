@@ -1,15 +1,16 @@
-            if (nums[i] != previous) {
-        for (int i = nums.length - 2; i >= 0; i--) {
-        int count = 1;
-        int max = nums[nums.length - 1];
-        int previous = max;
-        Arrays.sort(nums);
+            second=first;
+            first=nums[i];
+            third=second;
+        }
+        else if(nums[i]>second){
+            third=second;
+            second=nums[i];
+        }else if(nums[i]>third){
+            third=nums[i];
+        }
+       }
 
-
-
-
-
-
-                count++;
-
-                previous = nums[i];
+       if(third==Long.MIN_VALUE){
+        return (int) first;
+       }
+       return (int)third;
