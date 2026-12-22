@@ -1,0 +1,16 @@
+            first=nums[i];
+        }
+        else if(nums[i]>second){
+            third=second;
+            second=nums[i];
+        }else if(nums[i]>third){
+            third=nums[i];
+        }
+       }
+
+       if(third==Long.MIN_VALUE){
+        return (int) first;
+       }
+       return (int)third;
+    }
+}
