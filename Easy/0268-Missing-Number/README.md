@@ -18,6 +18,6 @@ Problem URL:
 https://leetcode.com/problems/missing-number/
 
 Submission Date:
-2026-12-22 14:28:10
+2026-12-22 14:29:23
 
 Generated automatically by LeetSync.
