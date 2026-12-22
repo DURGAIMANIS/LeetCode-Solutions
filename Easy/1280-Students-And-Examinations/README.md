@@ -16,6 +16,6 @@ Problem URL:
 https://leetcode.com/problems/students-and-examinations/
 
 Submission Date:
-2026-12-22 03:49:45
+2026-12-22 03:52:19
 
 Generated automatically by LeetSync.
