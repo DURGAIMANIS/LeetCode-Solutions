@@ -1,16 +1,11 @@
-                return nums[index];
             }
-            else if(index>k-1){
-            num[index]=temp;
+        }
 
-            if(index==k-1){
-            int temp=nums[right];
-            nums[right]=nums[index];
-                }
-            }
+            if (pq.size() > k) {
+                pq.poll();
 
-                    nums[i]=nums[index];
-                    nums[index]=temp;
-                    index++;
-                if(nums[i]>pivot){
-                    int temp=nums[i];
+            pq.add(nums[i]);
+
+        return pq.peek();
+    }
+}
