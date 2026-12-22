@@ -7,20 +7,22 @@ Difficulty: Easy
 Language: 1class Solution {
 2    public boolean containsDuplicate(int[] nums) {
 3        HashSet<Integer> set=new HashSet<>();
-4        for(int i=0;i<nums.length;i++){
-5            if(set.contains(nums[i])){//true
-6                return true;
-7            }
-8            set.add(nums[i]);
-9        }
-10        return false;
-11    }
-12}
+4        // Time Complexity: O(n)
+5        // Space Complexity: O(n)  because hashmap store n elements, so n space requires
+6        for(int i=0;i<nums.length;i++){
+7            if(set.contains(nums[i])){//true
+8                return true;
+9            }
+10            set.add(nums[i]);
+11        }
+12        return false;
+13    }
+14}
 
 Problem URL:
 https://leetcode.com/problems/contains-duplicate/
 
 Submission Date:
-2026-11-11 01:42:22
+2026-12-22 05:45:29
 
 Generated automatically by LeetSync.
