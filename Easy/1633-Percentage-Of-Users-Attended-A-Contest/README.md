@@ -18,6 +18,6 @@ Problem URL:
 https://leetcode.com/problems/percentage-of-users-attended-a-contest/
 
 Submission Date:
-2026-12-22 07:13:08
+2026-12-22 07:15:53
 
 Generated automatically by LeetSync.
