@@ -1,15 +1,16 @@
-            int index=left;
-
-            for(int i=left;i<right;i++){
-                if(nums[i]>pivot){
-                    int temp=nums[i];
-                    nums[i]=nums[index];
-                    nums[index]=temp;
-                }
+                return nums[index];
             }
-                    index++;
+            else if(index>k-1){
+            num[index]=temp;
 
+            if(index==k-1){
             int temp=nums[right];
             nums[right]=nums[index];
-            num[index]=nu
-        }
+                }
+            }
+
+                    nums[i]=nums[index];
+                    nums[index]=temp;
+                    index++;
+                if(nums[i]>pivot){
+                    int temp=nums[i];
