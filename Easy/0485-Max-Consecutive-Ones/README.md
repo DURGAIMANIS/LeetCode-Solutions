@@ -7,30 +7,28 @@ Difficulty: Easy
 Language: 1class Solution {
 2    public int findMaxConsecutiveOnes(int[] nums) {
 3        int maxcount=0;
-4
-5        int left=0;
-6        int right=nums.length;
-7
-8        int count=0;
-9
-10        while(left<right){
-11            if(nums[left]==1){
-12                count++;
-13                maxcount=Math.max(maxcount,count);
-14                left++;
-15            }else{
-16                count=0;
-17                left++;
-18            }
-19        }
-20        return maxcount;
-21    }
-22}
+4        int left=0;
+5        int right=nums.length;
+6        int count=0;
+7        
+8        while(left<right){
+9            if(nums[left]==1){
+10                count++;
+11                maxcount=Math.max(maxcount,count);
+12                left++;
+13            }else{
+14                count=0;
+15                left++;
+16            }
+17        }
+18        return maxcount;
+19    }
+20}
 
 Problem URL:
 https://leetcode.com/problems/max-consecutive-ones/
 
 Submission Date:
-2026-08-23 12:15:49
+2026-12-22 14:46:00
 
 Generated automatically by LeetSync.
