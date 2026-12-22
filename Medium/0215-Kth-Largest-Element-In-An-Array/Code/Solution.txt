@@ -10,6 +10,7 @@
         for (int i = 0; i < nums.length; i++) {
     public int findKthLargest(int[] nums, int k) {
 
-import java.util.PriorityQueue;
-
 class Solution {
+
+        return pq.peek();
+    }
