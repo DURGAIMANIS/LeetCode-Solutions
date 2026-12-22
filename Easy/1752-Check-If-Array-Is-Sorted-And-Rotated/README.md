@@ -17,6 +17,6 @@ Problem URL:
 https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/
 
 Submission Date:
-2026-08-31 17:22:07
+2026-12-22 14:45:10
 
 Generated automatically by LeetSync.
