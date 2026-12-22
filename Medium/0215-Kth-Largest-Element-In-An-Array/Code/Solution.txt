@@ -1,15 +1,15 @@
-class Solution {
-    public int findKthLargest(int[] nums, int k) {
-        int left =0;
-        int right =nums.length-1;
-
-        while(left<=right){
-            int pivot=nums[right];
             int index=left;
 
             for(int i=left;i<right;i++){
                 if(nums[i]>pivot){
-                    int temp=nums[left];
-                    nums[left]=nums;
-                    pivot=temp;
+                    int temp=nums[i];
+                    nums[i]=nums[index];
+                    nums[index]=temp;
                 }
+            }
+                    index++;
+
+            int temp=nums[right];
+            nums[right]=nums[index];
+            num[index]=nu
+        }
