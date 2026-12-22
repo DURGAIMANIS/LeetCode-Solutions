@@ -1,14 +1,15 @@
-                count++;
-                previous = nums[i];
-                if (count==3) {
-                    return nums[i];
-                }
             if (nums[i] != previous) {
         for (int i = nums.length - 2; i >= 0; i--) {
-            }
-        }
+        int count = 1;
+        int max = nums[nums.length - 1];
+        int previous = max;
+        Arrays.sort(nums);
 
-        return max;
-    }
-}
 
+
+
+
+
+                count++;
+
+                previous = nums[i];
