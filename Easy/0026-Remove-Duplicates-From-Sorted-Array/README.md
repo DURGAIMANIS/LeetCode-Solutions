@@ -22,6 +22,6 @@ Problem URL:
 https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 
 Submission Date:
-2026-11-19 12:58:58
+2026-12-22 05:47:53
 
 Generated automatically by LeetSync.
