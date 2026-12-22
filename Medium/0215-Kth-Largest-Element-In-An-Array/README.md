@@ -19,6 +19,6 @@ Problem URL:
 https://leetcode.com/problems/kth-largest-element-in-an-array/
 
 Submission Date:
-2026-12-22 05:20:04
+2026-12-22 05:22:05
 
 Generated automatically by LeetSync.
