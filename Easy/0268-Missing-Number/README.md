@@ -22,6 +22,6 @@ Problem URL:
 https://leetcode.com/problems/missing-number/
 
 Submission Date:
-2026-12-22 14:19:55
+2026-12-22 14:23:36
 
 Generated automatically by LeetSync.
