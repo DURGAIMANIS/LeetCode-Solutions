@@ -1,0 +1,10 @@
+# Write your MySQL query statement below
+select name
+from Employee e
+where e.id  in (
+    select e2.managerId
+    from Employee e2
+    WHERE managerId IS NOT NULL
+    group by e2.managerId
+    having count(e2.managerId)>=5
+);
