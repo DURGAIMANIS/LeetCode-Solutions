@@ -1,4 +1,9 @@
 
+            if(map2.containsKey(b)&&map2.get(b)!=a){
+                return false;
+            }
+
+            map1.put(a,b);//e->a
             if(map1.containsKey(a)&&map1.get(a)!=b){
                 return false;
             }
@@ -9,8 +14,3 @@
             char a=s.charAt(i);
         HashMap<Character,Character> map1=new HashMap<>();
         HashMap<Character,Character> map2=new HashMap<>();
-            if(map2.containsKey(b)&&map2.get(b)!=a){
-                return false;
-            }
-        if(s.length()!=t.length()) return false;
-
