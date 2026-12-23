@@ -1,0 +1,5 @@
+# Write your MySQL query statement below
+select s.user_id,round(ifnull((select COUNT(*) from Confirmations c2 where s.user_id=c2.user_id and c2.
+action ='confirmed') / (select COUNT(*) from Confirmations c2 where s.user_id=c2.user_id) ,0),2) as 
+'Confriemation_rate'
+from Signups s;
