@@ -1,6 +1,8 @@
-class Solution {
-    public String longestCommonPrefix(String[] strs) {
         String prefix=strs[0];
+        // Time Complexity: O(n * m)
+        // n -> number of strings
+        // m -> length of the strings
+        // Space Complexity: O(1)
 
         for(int i=1;i<strs.length;i++){
             while(!strs[i].startsWith(prefix)){
@@ -9,6 +11,4 @@ class Solution {
         }
         return prefix;
     }
-        // Time Complexity: O(n * m)
-// Space Complexity: O(1)
 }
