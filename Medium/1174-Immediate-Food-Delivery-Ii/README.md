@@ -1,0 +1,24 @@
+# Immediate Food Delivery II
+
+Problem Number: 1174
+
+Difficulty: Medium
+
+Language: | delivery_id | customer_id | order_date | customer_pref_delivery_date |
+| ----------- | ----------- | ---------- | --------------------------- |
+| 1           | 1           | 2019-08-01 | 2019-08-02                  |
+| 2           | 2           | 2019-08-02 | 2019-08-02                  |
+| 3           | 1           | 2019-08-11 | 2019-08-12                  |
+| 4           | 3           | 2019-08-24 | 2019-08-24                  |
+| 5           | 3           | 2019-08-21 | 2019-08-22                  |
+| 6           | 2           | 2019-08-11 | 2019-08-13                  |
+| 7           | 4           | 2019-08-09 | 2019-08-09                  |
+| 8           | 4           | 2019-08-09 | 2019-08-11                  |
+
+Problem URL:
+https://leetcode.com/problems/immediate-food-delivery-ii/
+
+Submission Date:
+2026-12-23 15:14:40
+
+Generated automatically by LeetSync.
