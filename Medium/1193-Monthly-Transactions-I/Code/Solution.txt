@@ -1,9 +1,14 @@
-# Write your MySQL query statement below
-select 
-  DATE_FORMAT(trans_date, '%Y-%m') AS month,
-  country,count(*) AS trans_count,
-  sum(amount) AS approved_count,
-  sum(t.state='approved') AS trans_total_amount,
-from Transactions t
-  SUM(CASE WHEN state = 'approved' THEN amount ELSE 0 END) AS approved_total_amount
-GROUP BY DATE_FORMAT(trans_date, '%Y-%m'), country;
+    SUM(t.amount) AS trans_total_amount,
+
+    IFNULL(
+        (SELECT SUM(t1.amount)
+         FROM Transactions t1
+         WHERE t1.state = 'approved'
+           AND MONTH(t1.trans_date) = MONTH(t.trans_date)
+           AND YEAR(t1.trans_date) = YEAR(t.trans_date)
+           AND t1.country <=> t.country
+        ), 0
+    ) AS approved_total_amount
+
+FROM Transactions t
+GROUP BY DATE_FORMAT(t.trans_date, '%Y-%m'), t.country;
