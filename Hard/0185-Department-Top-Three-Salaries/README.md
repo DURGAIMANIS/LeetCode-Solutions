@@ -20,6 +20,6 @@ Problem URL:
 https://leetcode.com/problems/department-top-three-salaries/
 
 Submission Date:
-2026-12-22 01:04:50
+2026-12-24 06:47:15
 
 Generated automatically by LeetSync.
