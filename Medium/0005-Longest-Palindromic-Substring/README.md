@@ -37,6 +37,6 @@ Problem URL:
 https://leetcode.com/problems/longest-palindromic-substring/
 
 Submission Date:
-2026-10-12 06:00:09
+2026-12-24 07:01:07
 
 Generated automatically by LeetSync.
