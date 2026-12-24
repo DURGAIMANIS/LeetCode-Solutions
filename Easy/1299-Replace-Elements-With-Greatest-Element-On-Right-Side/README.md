@@ -6,22 +6,23 @@ Difficulty: Easy
 
 Language: 1class Solution {
 2    public int[] replaceElements(int[] arr) {
-3        int max = -1;
-4        for (int i = arr.length - 1; i >= 0; i--) {
-5            int current = arr[i];
-6            arr[i] = max;
-7            if (current > max) {
-8                max = current;
+3        for (int i = 0; i < arr.length; i++) {
+4            int max = -1;
+5            for (int j = i + 1; j < arr.length; j++) {
+6                if (arr[j] > max) {
+7                    max = arr[j];
+8                }
 9            }
-10        }
-11        return arr;
-12    }
-13}
+10            arr[i] = max;
+11        }
+12        return arr;
+13    }
+14}
 
 Problem URL:
 https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/
 
 Submission Date:
-2026-12-24 06:58:59
+2026-12-24 07:00:06
 
 Generated automatically by LeetSync.
